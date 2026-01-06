@@ -1,0 +1,157 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #100e14;
+}
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+
+}
+
+#Header {
+  background-color: #fff;
+
+  .Header {
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    a {
+      text-decoration: none;
+    }
+
+    h1 {
+      display: flex;
+    }
+
+    .header-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-right: 400px;
+      gap: 40px;
+    }
+    .span {
+      display: flex;
+      gap: 30px;
+    }
+  }
+}
+
+#Hero {
+  .Hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px;
+
+    .Hero-nav {
+      color: #fff;
+
+      P {
+        margin-top: 30px;
+        color: #ffffffb2;
+      }
+
+      .span {
+        button {
+          margin-top: 30px;
+          margin-left: 15px;
+          width: 200px;
+          padding: 13px;
+          background-color: #ff4343;
+          border: none;
+          border-radius: 3px;
+          color: #fff;
+        }
+
+        img {
+          /* position: relative; */
+          right: 40px;
+          top: 3px;
+        }
+
+        h5 {
+          margin-top: 20px;
+          color: #ffffff;
+          font-weight: 100;
+        }
+      }
+    }
+  }
+}
+
+#Hero-img {
+  .container {
+    width: 90%;
+    padding: 0px 60px;
+  }
+
+  .hero-img {
+    position: absolute;
+
+    .img1 {
+      .img2 {
+        position: relative;
+        right: 170px;
+        top: 20px;
+      }
+    }
+  }
+}
+
+#Shoot {
+  .Shoot {
+    display: flex;
+    color: #fff;
+    align-items: center;
+    margin-top: 100px;
+
+    .Shoot-nav {
+      padding: 0px 30px;
+
+      h1 {
+        font-size: 50px;
+        font-weight: 100;
+      }
+
+      p {
+        margin-top: 0px;
+        color: #ffffff80;
+        line-height: 22px;
+      }
+    }
+
+    .Shoot-van {
+      position: absolute;
+      left: 120px;
+      top: 930px;
+
+      .img1 {
+        position: relative;
+        left: 230px;
+      }
+
+      .img2 {
+        position: relative;
+        left: 40px;
+      }
+    }
+  }
+}
+
+#Enrich {
+  .Enrich {
+    .Enrich-nav {
+      color: #fff;
+    }
+  }
+}
