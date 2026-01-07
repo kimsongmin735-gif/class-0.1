@@ -90,68 +90,84 @@ body {
 }
 
 #Hero-img {
-  .container {
-    width: 90%;
-    padding: 0px 60px;
-  }
+ 
+.hero-img{
+position: relative;
+ padding: 0px 50px;
+.img1{
 
-  .hero-img {
-    position: absolute;
 
-    .img1 {
-      .img2 {
-        position: relative;
-        right: 170px;
-        top: 20px;
-      }
-    }
-  }
+.img2{
+  position: absolute;
+  right:  120px;
+ 
 }
 
-#Shoot {
-  .Shoot {
-    display: flex;
+}
+
+}
+
+}
+
+#Shoot{
+
+.Shoot{
+
+display: flex;
+justify-content:space-between;
+align-items: center;
+
+.Shoot-nav{
+  color: #fff;
+
+  h1{
     color: #fff;
-    align-items: center;
-    margin-top: 100px;
-
-    .Shoot-nav {
-      padding: 0px 30px;
-
-      h1 {
-        font-size: 50px;
-        font-weight: 100;
-      }
-
-      p {
-        margin-top: 0px;
-        color: #ffffff80;
-        line-height: 22px;
-      }
-    }
-
-    .Shoot-van {
-      position: absolute;
-      left: 120px;
-      top: 930px;
-
-      .img1 {
-        position: relative;
-        left: 230px;
-      }
-
-      .img2 {
-        position: relative;
-        left: 40px;
-      }
-    }
+    font-size: 50px;
+    font-weight: 100;
   }
+
+  p{
+    margin-top: 15px;
+    line-height: 22px;
+    color: #FFFFFF80;
+  }
+
+
 }
 
-#Enrich {
-  .Enrich {
-    .Enrich-nav {
-      color: #fff;
-    }
-  }
+.Shoot-van{
+
+ position: relative;
+
+.img1{
+ position: relative;
+right: 150px;
+}
+
+.img2{
+  position: absolute;
+  left: 170px;
+}
+
+}
+
+
+}
+
+}
+
+#Enrich{
+
+.Enrich{
+
+
+  
+Enrich-nav{
+
+
+
+}
+
+}
+
 }
